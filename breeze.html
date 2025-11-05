@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Breeze Hotel</title>
+  <link rel="stylesheet" href="breeze.css" />
+</head>
+<body>
+  <header>
+    <h1>Breeze Hotel & Restaurant</h1>
+    <p>Refreshments to ease your mood</p>
+    <div class="header-controls">
+      <button id="toggleMode">Dark Mode</button>
+      <button id="cartButton">Cart (<span id="cartCount">0</span>)</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="menu">
+      <h2>Drinks Menu</h2>
+      <div class="searchbar">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search for a drink..."
+        />
+      </div>
+      <div class="drinks" id="drinkList"></div>
+    </section>
+  </main>
+
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <span id="closeCart" class="close">&times;</span>
+      <h2>Your Order</h2>
+      <ul id="cartItems"></ul>
+      <p id="totalPrice">Total: Ksh 0</p>
+      <button id="checkoutButton">Checkout</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Breeze Hotel | All rights reserved</p>
+  </footer>
+
+  <script src="breeze.js"></script>
+</body>
+</html>
